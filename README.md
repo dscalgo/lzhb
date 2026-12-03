@@ -124,3 +124,8 @@ The following extensions are appended to the filename:
 ## Known Issues
 
 - `UkkonenSTree::~UkkonenSTree()` currently does nothing
+
+## License
+
+The original code is released under the [MIT License](LICENSE).
+Bundled third-party files (libsais, cxxopts, AtCoder Library) remain under their own licenses; see [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
